@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-10T21:05:46.785Z",
+  "generatedAt": "2026-12-11T07:21:28.396Z",
   "source": "U.S. Census Bureau, International Trade Data API",
   "sourceUrl": "https://www.census.gov/foreign-trade/",
   "hsCode": "080929",
@@ -196,6 +196,12 @@
     },
     {
       "month": "2026-08",
+      "valueMonthly": null,
+      "valueYearToDate": null,
+      "error": true
+    },
+    {
+      "month": "2026-09",
       "valueMonthly": null,
       "valueYearToDate": null,
       "error": true
